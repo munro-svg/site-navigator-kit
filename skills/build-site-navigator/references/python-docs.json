@@ -1,0 +1,66 @@
+{
+  "name": "Python 3 文档导览",
+  "origins": [
+    "https://docs.python.org"
+  ],
+  "pages": [
+    {
+      "id": "venv",
+      "title": "虚拟环境和包",
+      "url": "https://docs.python.org/zh-cn/3/tutorial/venv.html",
+      "mode": "answer",
+      "tasks": [
+        "创建虚拟环境",
+        "venv",
+        "隔离依赖"
+      ],
+      "summary": "为不同项目分别管理依赖。",
+      "evidence": "在项目目录运行 python -m venv .venv 创建环境。激活命令因操作系统而异，请查看教程。"
+    },
+    {
+      "id": "json",
+      "title": "JSON 编码与解码",
+      "url": "https://docs.python.org/zh-cn/3/library/json.html",
+      "mode": "guide",
+      "summary": "查找字典序列化、字符串解析和文件读写的官方示例。",
+      "tasks": [
+        "读写 JSON",
+        "json.loads"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "日期和时间类型",
+      "url": "https://docs.python.org/zh-cn/3/library/datetime.html",
+      "mode": "guide",
+      "summary": "查看日期格式、时间差与时区相关方法。",
+      "tasks": [
+        "处理日期",
+        "datetime",
+        "日期格式"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "query": "怎么创建虚拟环境？",
+      "first": "venv"
+    },
+    {
+      "query": "隔离依赖",
+      "first": "venv"
+    },
+    {
+      "query": "怎么读写 ＪＳＯＮ",
+      "first": "json"
+    },
+    {
+      "query": "datetime",
+      "first": "time"
+    },
+    {
+      "query": "买电影票",
+      "first": null
+    }
+  ]
+}

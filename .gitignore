@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env*
+.venv/
+*.sqlite*
+*.db
+*.jsonl
+feedback_reports/
+feedback_demo*/
+页面向量索引缓存.json
+*评测结果*.json
+dist/
+*.zip
+.DS_Store

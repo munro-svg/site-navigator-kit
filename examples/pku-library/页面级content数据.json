@@ -1,0 +1,67 @@
+{
+  "pages": [
+    {
+      "page_id": 4,
+      "title": "科技查新",
+      "url": "https://www.lib.pku.edu.cn/2xxzzfw/23kjcx/index.htm",
+      "content": "需要科技查新报告时，在此查看申请流程、材料说明及办理入口。",
+      "raw_content": "需要科技查新报告时，在此查看申请流程、材料说明及办理入口。",
+      "answer_mode": "page_guidance",
+      "is_active": 1
+    },
+    {
+      "page_id": 15,
+      "title": "书刊借阅",
+      "url": "https://www.lib.pku.edu.cn/3wxbz/33skjy/index.htm",
+      "content": "先查询馆藏位置。开架图书可在自助借书机办理，闭架图书按馆藏位置查看预约或现场取书方式。",
+      "raw_content": "先查询馆藏位置。开架图书可在自助借书机办理，闭架图书按馆藏位置查看预约或现场取书方式。",
+      "answer_mode": "direct_answer",
+      "is_active": 1
+    },
+    {
+      "page_id": 46,
+      "title": "馆际互借/文献传递",
+      "url": "https://www.lib.pku.edu.cn/3wxbz/36gjhjwxcd/index.htm",
+      "content": "需要本馆未收藏的论文或图书时，可查看馆际互借及文献传递申请入口和费用。",
+      "raw_content": "需要本馆未收藏的论文或图书时，可查看馆际互借及文献传递申请入口和费用。",
+      "answer_mode": "page_guidance",
+      "is_active": 1
+    },
+    {
+      "page_id": 49,
+      "title": "分馆借阅FAQ",
+      "url": "https://www.lib.pku.edu.cn/3wxbz/38fgjfwss/fgjyFAQ/index.htm",
+      "content": "查看分馆借阅资格、预约取书和通知方式。",
+      "raw_content": "查看分馆借阅资格、预约取书和通知方式。",
+      "answer_mode": "page_guidance",
+      "is_active": 1
+    },
+    {
+      "page_id": 64,
+      "title": "馆藏借阅制度",
+      "url": "https://www.lib.pku.edu.cn/5jlhd/55gzzd/551gcjyzd/index.htm",
+      "content": "办理借书可使用本人的校园卡或借书证。特殊馆藏须核对所属阅览室规则。",
+      "raw_content": "办理借书可使用本人的校园卡或借书证。特殊馆藏须核对所属阅览室规则。",
+      "answer_mode": "direct_answer",
+      "is_active": 1
+    },
+    {
+      "page_id": 68,
+      "title": "北京大学图书馆读者借阅数量和期限",
+      "url": "https://www.lib.pku.edu.cn/5jlhd/55gzzd/558wjcshqx/index.htm",
+      "content": "可借册数和借阅期限依读者类别及图书类型而异。核实教参书是否适用14天借期时，请查对应类别的注释。",
+      "raw_content": "可借册数和借阅期限依读者类别及图书类型而异。核实教参书是否适用14天借期时，请查对应类别的注释。",
+      "answer_mode": "direct_answer",
+      "is_active": 1
+    },
+    {
+      "page_id": 92,
+      "title": "活动日历",
+      "url": "https://www.lib.pku.edu.cn/hdrl/index.htm",
+      "content": "查看讲座与活动列表。日期和报名状态请点进官网确认。",
+      "raw_content": "查看讲座与活动列表。日期和报名状态请点进官网确认。",
+      "answer_mode": "page_guidance",
+      "is_active": 1
+    }
+  ]
+}

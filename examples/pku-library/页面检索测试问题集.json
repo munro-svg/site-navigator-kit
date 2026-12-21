@@ -1,0 +1,58 @@
+[
+  {
+    "case_id": 1,
+    "query": "科技查新怎么办理？",
+    "identity": null,
+    "expected_page_ids": [
+      4
+    ]
+  },
+  {
+    "case_id": 2,
+    "query": "我想借书",
+    "identity": null,
+    "expected_page_ids": [
+      15
+    ]
+  },
+  {
+    "case_id": 3,
+    "query": "学校没买的论文原文怎么获取？",
+    "identity": null,
+    "expected_page_ids": [
+      46
+    ]
+  },
+  {
+    "case_id": 4,
+    "query": "分馆如何预约取书？",
+    "identity": null,
+    "expected_page_ids": [
+      49
+    ]
+  },
+  {
+    "case_id": 5,
+    "query": "馆藏借阅制度在哪里？",
+    "identity": null,
+    "expected_page_ids": [
+      64
+    ]
+  },
+  {
+    "case_id": 6,
+    "query": "借书期限和册数怎么查？",
+    "identity": null,
+    "expected_page_ids": [
+      68
+    ]
+  },
+  {
+    "case_id": 7,
+    "query": "最近有哪些讲座活动？",
+    "identity": null,
+    "expected_page_ids": [
+      92
+    ]
+  }
+]

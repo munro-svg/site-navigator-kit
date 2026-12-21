@@ -1,0 +1,22 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f3f6f3; color:#18362f; font:15px/1.65 system-ui,sans-serif }
+main { margin:0 auto; max-width:660px; padding:clamp(18px,5vw,36px) }
+body.popup { width:390px }
+header, form, nav { display:flex; align-items:center; gap:9px }
+header { color:#126552; font-size:13px; font-weight:600 }
+h1 { font-size:clamp(23px,4vw,30px); margin:14px 0 16px; line-height:1.3 }
+input,button { font:inherit; border:0; border-radius:12px; padding:10px 15px }
+input { min-width:0; flex:1; border:1px solid #c3d5cd; background:white }
+button { color:white; background:#126552; cursor:pointer }
+button:hover { background:#0b483c }
+:focus-visible { outline:3px solid #edaf64; outline-offset:2px }
+nav { flex-wrap:wrap; margin:12px 0 22px; gap:6px }
+nav button { color:#126552; background:#e1ede6; padding:5px 11px; font-size:13px; border-radius:20px }
+nav button:hover { background:#cde3d9 }
+#status,footer,small { color:#506961; font-size:13px }
+article { margin-top:10px; border:1px solid #dce7e1; border-radius:14px; padding:16px; background:white; overflow-wrap:anywhere }
+article:hover { border-color:#82bca7 }
+a { color:#0b6052; font-size:17px; font-weight:650; text-decoration:none }
+a:hover { text-decoration:underline }
+p { margin:6px 0 }
+footer { margin-top:22px }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "网站导航助手构建器"
+  short_description: "从真实页面和任务清单构建可运行的网站导航与带来源的问答助手"
+  default_prompt: "使用 $build-site-navigator 为我指定的网站整理公开服务入口，构建可运行的导航助手并验证真实任务。"
